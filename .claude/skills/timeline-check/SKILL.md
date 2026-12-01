@@ -13,7 +13,8 @@ description: Check whether a project is on track by comparing recent activity an
 ## Output
 Numbered fragments, one line each, one link last:
 1. **On-track opinion**: on track, or at risk of WHAT (missing the <date> deadline, shipping with a known bug, scope or requirements changing), with the deadline or that none exists, how sure, why. About the project itself (dates, requirement changes, bugs and quality), not ticket housekeeping. On Fridays, a one-line status and whether it moved since last week.
-2. **Findings**: `N.` per check below, each naming the work in plain words (what is being built or changed, what it fixes or is for), never by ticket or PR number or title. Mark uncertain items "Unsure" with the facts.
+2. **Post-launch work**: if the project has already launched (v1 shipped), say in plain language how the remaining work fits into the larger project and why it is being done after launch (approved follow-up scope, a fix for a gap found after launch, cleanup, or polish); if the reason isn't written down, say "reason not stated (Unsure)". Flag post-launch work that is not in the PRD, spec or timeline as scope creep or a timeline-visibility gap.
+3. **Findings**: `N.` per check below, each naming the work in plain words (what is being built or changed, what it fixes or is for), never by ticket or PR number or title. Mark uncertain items "Unsure" with the facts.
 
 ## Steps
 1. Find the timeline and docs. If none, say so and ask. Don't guess. Use the timeline only for milestones and dates, not for who is assigned.

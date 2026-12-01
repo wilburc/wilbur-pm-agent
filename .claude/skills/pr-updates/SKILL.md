@@ -16,7 +16,8 @@ Numbered fragments, one line each, one link last. Leave out empty sections. Each
 2. **Test in staging now**: one line per flow: who does what where, what to check. [PR or ticket]
 3. **Merged, not in staging yet**: what changed, "not in staging yet" or "staging status unknown", what you checked. [PR]
 4. **Not ticketed**: the work, described in plain words, that is scoped or in a PR but has no ticket. [source section]
-5. **Board hygiene**: the work described in plain words, then the problem: not under the epic, no clear version, unclear, blocked, or out of date. [ticket]
+5. **Why we're still working on this**: only if the project has already launched (v1 shipped). One line per open piece of work: how it fits into the larger project (what the launch delivered vs what this adds) and why it is being done after launch (approved follow-up scope, a fix for a gap found after launch, cleanup, or polish). If the reason is not written down, say "reason not stated (Unsure)". [source]
+6. **Board hygiene**: the work described in plain words, then the problem: not under the epic, no clear version, unclear, blocked, or out of date. [ticket]
 
 ## Steps
 1. Read recent Slack, open and merged PRs, and the Jira epic and its tickets.

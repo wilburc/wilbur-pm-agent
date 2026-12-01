@@ -12,12 +12,14 @@ description: Build and send the end-of-day digest of one or more project channel
 ## Output
 Separate top-level DMs to the lead, not replies in an existing thread, one message per project. Each message, in this order:
 1. **Headline**: status of the project itself, one line: on track, or at risk of WHAT, with the deadline (or that none exists). Based on deadlines and dates, new or changed requirements, and bugs and quality; not ticket or PR housekeeping.
-2. **Questions for you**: first, with items waiting on the lead. Open decisions are questions, not concerns. `N. <what/why>. Ask: <ask>. Rec: <rec> (opinion). By: <date>. Who: <name>. [link]`
-3. **Concerns**: everything else (including decisions made): `N. **<type>**: <plain description of the work and what is at stake>. [link]`. Don't repeat anything already in a question.
-4. **Merged today**: `N.` one line per item, led by what the work does for users; "Test in staging now" vs "Not in staging yet". Leave out if nothing merged.
+2. **Why we're still working on this**: only for a project that has already launched (v1 shipped). One or two numbered lines: how the remaining work fits into the larger project (what the launch delivered vs what this work adds) and why it is done after launch (approved follow-up scope, a fix for a gap found after launch, cleanup, or polish). If the reason is not written down anywhere, say "reason not stated (Unsure)". Omit for a project that has not launched.
+3. **Questions for you**: first, with items waiting on the lead. Open decisions are questions, not concerns. `N. <what/why>. Ask: <ask>. Rec: <rec> (opinion). By: <date>. Who: <name>. [link]`
+4. **Concerns**: everything else (including decisions made): `N. **<type>**: <plain description of the work and what is at stake>. [link]`. Don't repeat anything already in a question.
+5. **Merged today**: `N.` one line per item, led by what the work does for users; "Test in staging now" vs "Not in staging yet". Leave out if nothing merged.
 Every item, in every section, starts with what the work is and what it is for or fixes, in plain words. Never a ticket or PR number or title; the number lives only in the trailing link.
 Example. Bad: "PROJ-123 in PR REVIEW. [ticket]". Good: "Link that opens a specific hotel from an itinerary: code finished, waiting on review. [PR]"
 Headline example. Bad: "At risk, low confidence." Good: "At risk of missing the 12/15 launch: login screen not done, no owner for the backend part."
+Post-launch example. Good: "Why we're still working on this: launch delivered booking and itineraries; this adds itinerary sharing, follow-up scope approved after launch because advisors kept asking for it." Bad: "Why we're still working on this: PROJ-456."
 Numbering is continuous across the whole digest run, including across project messages, so every item has a unique number.
 A cross-project item goes in the message of the project it concerns, or a short extra message only if it truly spans projects. Keep each message under Slack's 12,000-character limit; if a project exceeds it, split it into numbered parts.
 
