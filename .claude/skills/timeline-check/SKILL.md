@@ -13,7 +13,7 @@ description: Check whether a project is on track by comparing recent activity an
 ## Output
 Numbered fragments, one line each, one link last:
 1. **On-track opinion**: on track or at risk, how sure, why. On Fridays, a one-line status and whether it moved since last week.
-2. **Findings**: `N.` per check below. Mark uncertain items "Unsure" with the facts.
+2. **Findings**: `N.` per check below, each naming the work in plain words (what is being built or changed, what it fixes or is for), never by ticket or PR number or title. Mark uncertain items "Unsure" with the facts.
 
 ## Steps
 1. Find the timeline and docs. If none, say so and ask. Don't guess. Use the timeline only for milestones and dates, not for who is assigned.
@@ -33,7 +33,7 @@ Numbered fragments, one line each, one link last:
 
 ## Rules
 - Read-only. Never post, comment, or edit anything.
-- Style: terse fragments, no full sentences. Numbered items so the lead can cite them by number. Key facts only, ONE link per item (the exact section), placed last. Plain words: say what it means first; no jargon, ticket numbers, or code names in the lead; define a technical term if unavoidable.
+- Style: terse fragments, no full sentences. Numbered items so the lead can cite them by number. Key facts only, ONE link per item (the exact section), placed last. Plain words: say what it means first; no jargon or code names in the lead; define a technical term if unavoidable. Every item LEADS with a plain-language description of the work itself: what is being built or changed, and the user-visible problem it fixes or the outcome it is for. Never use a ticket number, PR number, or ticket/PR title as the description or as a stand-in for it. Numbers appear only inside the single trailing link, whose text can be short ("PR", "ticket").
 - When the lead asks to expand item N, give the full detail then: what and why, options with tradeoffs, your recommendation (marked opinion), what happens if nobody decides, who decides, links.
 - Link the exact section of each document involved (heading anchor, message link, ticket, or PR file and line) and quote or name the passage in a few words; if a section link isn't possible, name the heading. For a finding about two documents, one link per side.
 - Don't report an item twice; if it changed, say what changed.

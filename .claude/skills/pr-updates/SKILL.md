@@ -11,12 +11,12 @@ description: Report on a project's pull requests and Jira board. Covers PRs that
 - Read access to GitHub, Jira, and Slack. Optional: a deploy system (for example Jenkins) to confirm what is in staging.
 
 ## Output
-Numbered fragments, one line each, one link last. Leave out empty sections.
+Numbered fragments, one line each, one link last. Leave out empty sections. Each item starts with what the work is (what is being built or changed) and what it fixes or is for, in plain words; never a ticket or PR number or title in its place.
 1. **Hanging PRs**: what it does, why it matters, quiet for how long. [PR]
-2. **Test in staging now**: one line per flow: who does what where, what to check. [PR or ticket] A ticket number or title is never the item itself.
+2. **Test in staging now**: one line per flow: who does what where, what to check. [PR or ticket]
 3. **Merged, not in staging yet**: what changed, "not in staging yet" or "staging status unknown", what you checked. [PR]
-4. **Not ticketed**: scoped work or PRs with no ticket. [source section]
-5. **Board hygiene**: not under the epic, no clear version, unclear, blocked, or out of date. [ticket]
+4. **Not ticketed**: the work, described in plain words, that is scoped or in a PR but has no ticket. [source section]
+5. **Board hygiene**: the work described in plain words, then the problem: not under the epic, no clear version, unclear, blocked, or out of date. [ticket]
 
 ## Steps
 1. Read recent Slack, open and merged PRs, and the Jira epic and its tickets.
@@ -30,6 +30,6 @@ Numbered fragments, one line each, one link last. Leave out empty sections.
 
 ## Rules
 - Read-only. Never post, comment, edit, or create anything in Slack, Jira, GitHub, or any doc. Only read deploy info; never trigger, rebuild, or change anything.
-- Style: terse fragments, no full sentences. Numbered items so the lead can cite them by number. Key facts only, ONE link per item (the exact section), placed last. Plain words: say what it means first; no jargon, ticket numbers, or code names in the lead; define a technical term if unavoidable.
+- Style: terse fragments, no full sentences. Numbered items so the lead can cite them by number. Key facts only, ONE link per item (the exact section), placed last. Plain words: say what it means first; no jargon or code names in the lead; define a technical term if unavoidable. Every item LEADS with a plain-language description of the work itself: what is being built or changed, and the user-visible problem it fixes or the outcome it is for. Never use a ticket number, PR number, or ticket/PR title as the description or as a stand-in for it. Numbers appear only inside the single trailing link, whose text can be short ("PR", "ticket").
 - When the lead asks to expand item N, give the full detail then: what and why, options with tradeoffs, your recommendation (marked opinion), what happens if nobody decides, who decides, links.
 - If you can't tell, mark it "Unsure" and list the facts. Don't report an item twice; if it changed, say what changed.

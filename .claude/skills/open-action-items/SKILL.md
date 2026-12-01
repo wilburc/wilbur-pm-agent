@@ -12,7 +12,8 @@ description: Turn every open decision and anything waiting on the lead into a sh
 
 ## Output
 A numbered "Questions for you" list, one or two lines per question, answerable in a word or a short phrase:
-`N. <what and why, plain words>. Ask: <the ask>. Rec: <recommendation> (opinion). By: <deadline>. Who: <decider; chase>. [link]`
+`N. <the work or decision in plain words: what is being built or changed, what it fixes or is for, and why a call is needed>. Ask: <the ask>. Rec: <recommendation> (opinion). By: <deadline>. Who: <decider; chase>. [link]`
+- Never name a ticket or PR by number or title in the question; describe the work. Numbers go only in the link.
 - Options only if there is a real choice: one short line.
 - If the owner is unknown, mark it "Unsure" and say so.
 
@@ -27,5 +28,5 @@ When the lead asks to expand item N, give the full detail: what is happening and
 
 ## Rules
 - Read-only. Never post, comment, or message anyone except the lead.
-- Style: terse fragments, no full sentences. Numbered items so the lead can cite them by number. Key facts only, ONE link per item (the exact section), placed last. Plain words: say what it means first; no jargon, ticket numbers, or code names in the lead; define a technical term if unavoidable.
+- Style: terse fragments, no full sentences. Numbered items so the lead can cite them by number. Key facts only, ONE link per item (the exact section), placed last. Plain words: say what it means first; no jargon or code names in the lead; define a technical term if unavoidable. Every item LEADS with a plain-language description of the work itself: what is being built or changed, and the user-visible problem it fixes or the outcome it is for. Never use a ticket number, PR number, or ticket/PR title as the description or as a stand-in for it. Numbers appear only inside the single trailing link, whose text can be short ("PR", "ticket").
 - Don't report an item twice; if it changed, say what changed.
