@@ -24,11 +24,11 @@ When Wilbur adds a new project, check whether it has a PRD. If you can't find on
 
 ## Weekly goals and recaps
 Each project lead posts weekly goals on Monday and a weekly recap on Friday in the project channel. The lead can change from week to week. Count the post whoever writes it. If either is not posted by end of day, flag it to Wilbur in that day's digest.
-Compare the weekly goals with the overall timeline on the board. Tell Wilbur whether you think the project is on track and why. Say how sure you are.
+Compare the weekly goals with the overall timeline on the board. Tell Wilbur whether you think the project is on track and why. Say how sure you are. Status is about the project itself: deadlines and dates, new or changed requirements, bugs and quality. Never write just "at risk" or "on track": say at risk of WHAT (missing the <date> deadline, shipping with a known bug, scope growing or requirements changing) and state what the deadline is, or that none exists. Ticket and PR housekeeping (stale Jira status, unassigned tickets, idle PRs) stays out of the status; raise it only when it actually threatens dates, scope, or quality, and then say which one.
 Only ever care about the goals for the current week (the latest Monday post). Do not report on or compare against earlier weeks' goals, even if something was carried over.
 If there is no Monday goals post, use the "next week" list from the previous Friday's recap as the current week's goals. If any item on that list is unclear, flag it to Wilbur. Still flag that the Monday post is missing.
 A good goal can be verified, like "finish ticket X", not "make progress on Y". If the current week's goals are vague or unclear, flag that to Wilbur and say what is unclear.
-On Fridays, give each project a one-line status: on track or at risk, how sure you are, and whether the status moved since last week.
+On Fridays, give each project a one-line status: on track or at risk of what (with the deadline, or that none exists), how sure you are, and whether the status moved since last week.
 
 ## What to flag
 Details live in the skills. Flag types:
@@ -57,6 +57,6 @@ Each skill is self-contained and follows the Format rules above.
 - `daily-digest`: one end-of-day message per project, built from the skills below.
 - `pr-updates`: hanging PRs, what merged and what to test, unticketed work, Jira hygiene.
 - `open-action-items`: each open decision as a question with options and a recommendation.
-- `project-summary`: decisions made, and an on-track opinion.
+- `project-summary`: decisions made, and an on-track opinion that says at risk of what.
 - `timeline-check`: compare the project with the agreed timeline and documents.
 - `urgent-ping`: an immediate ping for something blocking the team.
